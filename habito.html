@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monitoramento de Hábitos</title>
+  <style>
+    th,
+    td {
+      border: 1px solid rgb(160 160 160);
+      padding: 8px 10px;
+      max-width: 200px;
+    }
+
+    th[scope="col"] {
+      background-color: #505050;
+      color: white;
+    }
+
+    th[scope="row"] {
+      background-color: #d6ecd4;
+    }
+
+    td {
+      text-align: center;
+    }
+
+    tr:nth-of-type(even) {
+      background-color: #eeeeee;
+    }
+
+    table {
+      border-collapse: collapse;
+      border: 2px solid rgb(140 140 140);
+      font-family: sans-serif;
+      font-size: 0.8rem;
+      letter-spacing: 1px;
+    }
+
+    caption {
+      caption-side: bottom;
+      padding: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="js-container"></div>
+
+  <script src="https://unpkg.com/supersimpledev/react.js"></script>
+  <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+  <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+
+  <script type="text/babel">
+
+    function Titulo() {
+
+      return (
+        <>
+          <h1>Monitoramento de Hábitos</h1>
+        </>
+      );
+    }
+
+    function MonthList() {
+
+      return (
+        <>
+          <label htmlFor="month-choise">Mês:</label>
+          <select name="months" id="month-choise">
+            <option value="">Selecione</option>
+            <option value="Janeiro">Janeiro</option>
+            <option value="Fevereiro">Fevereiro</option>
+            <option value="Março">Março</option>
+            <option value="Abril">Abril</option>
+            <option value="Maio">Maio</option>
+            <option value="Junho">Junho</option>
+            <option value="Julho">Julho</option>
+            <option value="Agosto">Agosto</option>
+            <option value="Setembro">Setembro</option>
+            <option value="Outubro">Outubro</option>
+            <option value="Novembro">Novembro</option>
+            <option value="Dezembro">Dezembro</option>
+          </select>
+
+
+        </>
+      );
+    }
+
+    function Habit() {
+
+      return (
+        <>
+          <table>
+            <tbody>
+              <tr>
+                <th scope="row" width="200"><span contentEditable="true">Novo Hábito</span></th>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td><td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+                <td>
+                  <button>A</button><button>B</button><button>C</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </>
+      );
+    }
+
+    function Description() {
+      return (
+        <>
+          <textarea name="description" id="description-id" placeholder="Observações" cols="250"></textarea>
+          <div>
+            <button>Salvar</button>
+          </div>
+        </>
+      );
+    }
+
+    function Weight() {
+
+      const weightUser = 65;
+
+      return (
+        <div>
+          <button>+</button>
+          <h3>Peso : {weightUser} Kg's</h3>
+          <button>_</button>
+          <button>Salvar Peso</button>
+        </div>
+      );
+    }
+
+    function Habits({ habits }) {
+      return (
+        <div>
+          {habits.map((h) => (
+            <Habit key={h.id} />
+          ))}
+        </div>
+      );
+    }
+
+    function AddHabit({ onAdd }) {
+      return (
+        <div>
+          <button type="button" onClick={onAdd}>
+            Adicionar Hábito
+          </button>
+        </div>
+      );
+    }
+
+    function App() {
+
+      const [habits, setHabits] = React.useState([{ id: crypto.randomUUID() }]);
+
+      function addHabit() {
+        setHabits((prev) => [...prev, { id: crypto.randomUUID() }]);
+      }
+
+
+      return (
+
+        <>
+          <Titulo />
+          <MonthList />
+          <Weight />
+          <Habits habits={habits} />
+          <AddHabit onAdd={addHabit}/>
+          <Description />
+        </>
+
+
+
+      );
+
+    }
+
+    const container = document.querySelector('.js-container');
+    ReactDOM.createRoot(container).render(<App />, container);
+
+  </script>
+
+</body>
+
+
+
+</html>
